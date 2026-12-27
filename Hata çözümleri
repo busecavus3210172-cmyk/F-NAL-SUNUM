@@ -1,0 +1,7 @@
+# Hata ve Çözümleri
+
+- *Hata:* [[UNİQUE KEY]] tanımlı bir sütuna aynı veriyi ikinci kez eklemeye çalışmak (Duplicate entry hatası).
+- *Neden:* Tabloda benzersiz olması gereken bir alana (örneğin aynı e-posta veya öğrenci numarasına) tekrar aynı kayıt girilmek istendi.
+- *Çözüm:* Yeni kayıt eklemeden önce verinin tabloda olup olmadığını [[SELECT]] ile kontrol etmek ve benzersiz bir değer girmek.
+
+#uygulama #sql #hata-cozumu
